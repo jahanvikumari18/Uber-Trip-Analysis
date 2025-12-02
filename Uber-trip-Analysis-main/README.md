@@ -44,8 +44,8 @@ This project uses Power BI to analyze Uber trip data for trends in bookings, rev
 
 ## 📬 Contact
 
-**Saptarshi Karmakar**  
-📧 [saptarshikarmakar916@gmail.com](mailto:saptarshikarmakar916@gmail.com)
+**Jahanvi Kumari**  
+📧 [jahanvikumari.0395@gmail.com](mailto:jahanvikumari.0395@gmail.com)
 
 ---
 
