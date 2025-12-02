@@ -1,6 +1,7 @@
 # 🚗 Uber Trip Analysis (Power BI Project)
 
-This project uses Power BI to analyze Uber trip data for trends in bookings, revenue, trip efficiency, time patterns, and location hotspots. It provides actionable insights for decision-makers in transportation or logistics.
+This project analyzes Uber trip data to uncover insights related to revenue, demand patterns, customer behavior, and operational efficiency.
+The dashboard is built using Power BI, incorporating DAX, data modeling, and Excel-based raw data processing.
 
 ---
 
@@ -41,6 +42,20 @@ This project uses Power BI to analyze Uber trip data for trends in bookings, rev
 - GitHub (Version Control)
 
 ---
+
+## 🧠 Key Learnings
+
+During this project, I learned:
+
+How to clean and transform messy real-world trip data
+
+Building a star-schema model for analysis
+
+Creating DAX measures like Average Fare, Trip Count, Efficiency Score
+
+Designing user-friendly dashboards
+
+Identifying business insights from temporal data
 
 ## 📬 Contact
 
